@@ -138,8 +138,8 @@ print(p4)
 
 The data clearly shows that casual riders and annual members use Cyclistic bikes differently. Casual riders favor longer, leisure-oriented rides (especially on weekends), while members use the service more frequently for daily commuting. By targeting weekend behavior and offering easy conversion paths, Cyclistic has a strong opportunity to turn casual users into profitable annual members.
 
-## Appendix
+### 9 Appendix
 
-- Cleaned dataset: `data_processed/all_trips_cleaned.rds`
-- Summary tables and plots saved in `data_processed/`
-- All code is reproducible using the accompanying R script.
+- **Cleaned dataset**: [`data_processed/all_trips_cleaned.rds`](data_processed/all_trips_cleaned.rds)
+- **Summary tables and plots**: [`data_processed/`](data_processed/)
+- **All code** is reproducible using the accompanying R script.
