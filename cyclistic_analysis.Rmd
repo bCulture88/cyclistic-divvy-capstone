@@ -99,25 +99,25 @@ Casual riders ride much longer on weekends.
 
 ## Visualizations
 
-### 1. Average Ride Length by User Type
+### Average Ride Length by User Type
 
 ```{r echo=FALSE}
 print(p1)
 ```
 
-### 2. Number of Rides by Day of Week
+### Number of Rides by Day of Week
 
 ```{r echo=FALSE}
 print(p2)
 ```
 
-### 3. Weekend vs Weekday Average Ride Length
+### Weekend vs Weekday Average Ride Length
 
 ```{r echo=FALSE}
 print(p3)
 ```
 
-### 4. Total Number of Rides by User Type
+### Total Number of Rides by User Type
 
 ```{r echo=FALSE}
 print(p4)
@@ -138,8 +138,10 @@ print(p4)
 
 The data clearly shows that casual riders and annual members use Cyclistic bikes differently. Casual riders favor longer, leisure-oriented rides (especially on weekends), while members use the service more frequently for daily commuting. By targeting weekend behavior and offering easy conversion paths, Cyclistic has a strong opportunity to turn casual users into profitable annual members.
 
-### 9 Appendix
+## Appendix
 
-- **Cleaned dataset**: [`data_processed/all_trips_cleaned.rds`](data_processed/all_trips_cleaned.rds)
-- **Summary tables and plots**: [`data_processed/`](data_processed/)
+- **Cleaned dataset**: [all_trips_cleaned.rds](https://github.com/bCulture88/cyclistic-divvy-capstone/blob/main/data_processed/all_trips_cleaned.rds)
+- **Summary tables and plots**: [data_processed folder](https://github.com/bCulture88/cyclistic-divvy-capstone/tree/main/data_processed)
 - **All code** is reproducible using the accompanying R script.
+
+
