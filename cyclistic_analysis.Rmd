@@ -140,7 +140,10 @@ The data clearly shows that casual riders and annual members use Cyclistic bikes
 
 ## Appendix
 
-- **Cleaned dataset**: [all_trips_cleaned.rds](https://github.com/bCulture88/cyclistic-divvy-capstone/blob/main/data_processed/all_trips_cleaned.rds)
+- **Cleaned dataset**: `all_trips_cleaned.rds` is generated locally by running the preprocessing script `01_import_and_combine.R`, starting from the original Divvy CSV files.
 - **Summary tables and plots**: [data_processed folder](https://github.com/bCulture88/cyclistic-divvy-capstone/tree/main/data_processed)
 - **All code** is reproducible using the accompanying R script.
+
+
+
 
