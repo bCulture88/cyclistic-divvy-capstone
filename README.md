@@ -27,7 +27,7 @@ The project investigates how **casual riders** and **annual members** use Cyclis
 ## How to View the Report
 Click the link above to open the full formatted report with table of contents.
 
-You can also open the `.Rmd` file in RStudio and click **Knit**.
+You can also open the `.Rmd` file in RStudio and click **Knit** to regenerate the HTML.
 
 ## Technologies Used
 - R + tidyverse
