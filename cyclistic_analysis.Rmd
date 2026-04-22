@@ -144,4 +144,3 @@ The data clearly shows that casual riders and annual members use Cyclistic bikes
 - **Summary tables and plots**: [data_processed folder](https://github.com/bCulture88/cyclistic-divvy-capstone/tree/main/data_processed)
 - **All code** is reproducible using the accompanying R script.
 
-
