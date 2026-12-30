@@ -21,16 +21,16 @@ library(janitor)
 library(vroom)
 library(ggplot2)
 
-all_trips       <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/all_trips_cleaned.rds")
-ride_summary    <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/ride_summary.rds")
-day_summary     <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/day_summary.rds")
-weekend_summary <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/weekend_summary.rds")
-day_ranking     <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/day_ranking.rds")
+# The report only needs the summaries, so the full cleaned dataset is not loaded here.
+ride_summary    <- readRDS("data_processed/ride_summary.rds")
+day_summary     <- readRDS("data_processed/day_summary.rds")
+weekend_summary <- readRDS("data_processed/weekend_summary.rds")
+day_ranking     <- readRDS("data_processed/day_ranking.rds")
 
-p1 <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/plot_p1.rds")
-p2 <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/plot_p2.rds")
-p3 <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/plot_p3.rds")
-p4 <- readRDS("/Users/lucamariani/Desktop/Capstone_Cyclist_Divvy_Project/cyclistic-divvy-analysis/data_processed/plot_p4.rds")
+p1 <- readRDS("data_processed/plot_p1.rds")
+p2 <- readRDS("data_processed/plot_p2.rds")
+p3 <- readRDS("data_processed/plot_p3.rds")
+p4 <- readRDS("data_processed/plot_p4.rds")
 ```
 
 ## Executive Summary
