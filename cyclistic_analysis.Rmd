@@ -71,7 +71,7 @@ The director of marketing wants to understand how casual riders and annual membe
 knitr::kable(ride_summary, caption = "Average, median and max ride length by user type", format = "html", digits = 1)
 ```
 
-Casual riders take almost **60% longer** rides on average than members (19.9 min vs 12.2 min).
+Casual riders take over **60% longer** rides on average than members (19.9 min vs 12.2 min).
 
 ### Most Popular Days (Ranking)
 
