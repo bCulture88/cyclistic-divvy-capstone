@@ -38,6 +38,7 @@ p4 <- readRDS("data_processed/plot_p4.rds")
 This analysis examines how **casual riders** and **annual members** use Cyclistic bikes differently, using 12 months of trip data (March 2025 – February 2026). The goal is to provide actionable insights to help convert casual riders into annual members.
 
 **Key Findings:**
+
 - Casual riders take significantly longer rides on average (19.9 minutes) compared to members (12.2 minutes).
 - Members complete far more rides overall and use the service more consistently.
 - Saturday is the busiest day overall.
